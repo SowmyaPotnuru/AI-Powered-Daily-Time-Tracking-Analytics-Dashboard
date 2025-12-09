@@ -24,7 +24,7 @@ Users can:
 
 ## 🎥 Video Walkthrough
 
-**Video Link:** *Add your Google Drive / YouTube Link Here*
+**Video Link:** https://drive.google.com/file/d/13qCzoIpsMn-gMQz3aXVF6U84thZGHHgX/view?usp=drive_link
 
 ### Your walkthrough should include:
 
@@ -107,18 +107,6 @@ Use VS Code Live Server:
 * Right-click on **index.html** → **Open with Live Server**
 
 This is required because **Firebase Auth does NOT work on file:/// URLs**.
-
----
-
-## 📸 Screenshots (Optional but Recommended)
-
-*Add screenshots or GIFs here:*
-
-* Login page
-* Signup page
-* Dashboard with activities
-* No data state
-* Analytics charts
 
 ---
 
