@@ -18,7 +18,7 @@ Users can:
 
 ## 🔗 Live Demo
 
-**Deployed Link:** *Add your hosted link here*
+**Deployed Link:** https://sowmyapotnuru.github.io/AI-Powered-Daily-Time-Tracking-Analytics-Dashboard/
 
 ---
 
